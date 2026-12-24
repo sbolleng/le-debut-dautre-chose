@@ -4,7 +4,7 @@ Liste de Sébastien, à rappeler à sa demande. Mise à jour du 24 décembre 202
 
 ## Il me faut quelque chose de Sébastien
 
-- [ ] Lien vers l'appli dans la carte « Faire », quand elle sera en ligne
+- Rien pour l'instant
 
 ## À faire
 
@@ -35,6 +35,7 @@ Liste de Sébastien, à rappeler à sa demande. Mise à jour du 24 décembre 202
 - [x] Carte « Viser » : nouvelle accroche « De Clamart au Mont-Blanc… »
 - [x] Maquettes d'exploration du site rapatriées dans le dossier archives
 - [x] Polices hébergées sur le site, plus rien chez Google (mentions légales à jour)
+- [x] Carte « Faire » : MyRunTools (lien vers myruntools.fr et nouvelle présentation PDF)
 - [x] Carte « Apprendre » : certification Facilitation & design d'ateliers obtenue (24 décembre)
 - [x] Statistiques de visite : abandonnées (décision du 24 décembre)
 - [x] Hébergement : GitHub Pages, gardé avec le nom de domaine
