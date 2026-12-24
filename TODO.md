@@ -37,7 +37,7 @@ Liste de Sébastien, à rappeler à sa demande. Mise à jour du 24 décembre 202
 - [x] Maquettes d'exploration du site rapatriées dans le dossier archives
 - [x] Polices hébergées sur le site, plus rien chez Google (mentions légales à jour)
 - [x] Hébergement : GitHub Pages, gardé avec le nom de domaine
-- [x] Nom de domaine sebastienbollengier.fr (OVH, zone DNS vers GitHub Pages) ; reste à cocher « Enforce HTTPS »
+- [x] Nom de domaine sebastienbollengier.fr (OVH, zone DNS vers GitHub Pages) : vérifié, site en HTTPS avec le cadenas
 - [x] Photo de 2023 (sourire, veste camel) sur l'accueil, « Qui écrit ? » et l'aperçu de partage ; une version plus grande la rendrait plus nette
 - [x] Objectif changé (24 décembre) : « Objectif Grand Raid des Pyrénées 2028 », arrivée au Tour du Moudang, calendrier mis à jour, options regroupées
 - [x] Rock'Angel du 5 décembre 2026 passé côté « déjà courues » (2:05:38)
