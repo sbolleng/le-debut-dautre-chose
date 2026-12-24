@@ -4,15 +4,13 @@ Liste de Sébastien, à rappeler à sa demande. Mise à jour du 24 décembre 202
 
 ## Il me faut quelque chose de Sébastien
 
-- [ ] Nom de domaine : à choisir (idées et vérification de disponibilité possibles)
-- [ ] Hébergement : GitHub Pages (gratuit, accepte un nom de domaine personnel), à valider
 - [ ] Lien vers l'appli dans la carte « Faire », quand elle sera en ligne
 
 ## À faire
 
 - [ ] Liens vers les sites des nouvelles courses (Senlis'oise, Loup Perdu, Boffi Fifty, Pierrefonds, Tour du Moudang), à vérifier avant ajout
 - [ ] Après chaque course : la passer côté « déjà courues » avec son temps (prochaine : D2B, 17 janvier 2027)
-- [ ] Statistiques de visite sans cookie (sans bandeau à faire accepter), après le choix du domaine
+- [ ] Statistiques de visite sans cookie (sans bandeau à faire accepter), possible maintenant que le domaine est choisi
 
 ## Plus tard
 
@@ -38,6 +36,8 @@ Liste de Sébastien, à rappeler à sa demande. Mise à jour du 24 décembre 202
 - [x] Carte « Viser » : nouvelle accroche « De Clamart au Mont-Blanc… »
 - [x] Maquettes d'exploration du site rapatriées dans le dossier archives
 - [x] Polices hébergées sur le site, plus rien chez Google (mentions légales à jour)
+- [x] Hébergement : GitHub Pages, gardé avec le nom de domaine
+- [x] Nom de domaine sebastienbollengier.fr (OVH, zone DNS vers GitHub Pages) ; reste à cocher « Enforce HTTPS »
 - [x] Photo de 2023 (sourire, veste camel) sur l'accueil, « Qui écrit ? » et l'aperçu de partage ; une version plus grande la rendrait plus nette
 - [x] Objectif changé (24 décembre) : « Objectif Grand Raid des Pyrénées 2028 », arrivée au Tour du Moudang, calendrier mis à jour, options regroupées
 - [x] Rock'Angel du 5 décembre 2026 passé côté « déjà courues » (2:05:38)
