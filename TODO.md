@@ -1,6 +1,6 @@
 # À faire
 
-Liste de Sébastien, à rappeler à sa demande. Mise à jour du 21 octobre 2026.
+Liste de Sébastien, à rappeler à sa demande. Mise à jour du 24 décembre 2026.
 
 ## Il me faut quelque chose de Sébastien
 
@@ -10,7 +10,8 @@ Liste de Sébastien, à rappeler à sa demande. Mise à jour du 21 octobre 2026.
 
 ## À faire
 
-- [ ] Après chaque course : la passer côté « déjà courues » avec son temps (prochaine : Rock'Angel, 5 décembre 2026)
+- [ ] Liens vers les sites des nouvelles courses (Senlis'oise, Loup Perdu, Boffi Fifty, Pierrefonds, Tour du Moudang), à vérifier avant ajout
+- [ ] Après chaque course : la passer côté « déjà courues » avec son temps (prochaine : D2B, 17 janvier 2027)
 - [ ] Statistiques de visite sans cookie (sans bandeau à faire accepter), après le choix du domaine
 
 ## Plus tard
@@ -37,4 +38,6 @@ Liste de Sébastien, à rappeler à sa demande. Mise à jour du 21 octobre 2026.
 - [x] Carte « Viser » : nouvelle accroche « De Clamart au Mont-Blanc… »
 - [x] Maquettes d'exploration du site rapatriées dans le dossier archives
 - [x] Polices hébergées sur le site, plus rien chez Google (mentions légales à jour)
+- [x] Objectif changé (24 décembre) : « Objectif Grand Raid des Pyrénées 2028 », arrivée au Tour du Moudang, calendrier mis à jour, options regroupées
+- [x] Rock'Angel du 5 décembre 2026 passé côté « déjà courues » (2:05:38)
 - [x] Clam Trail du 18 octobre 2026 passé côté « déjà courues » (49:48)
