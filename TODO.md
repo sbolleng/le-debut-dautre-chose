@@ -10,11 +10,10 @@ Liste de Sébastien, à rappeler à sa demande. Mise à jour du 24 décembre 202
 
 - [ ] Liens vers les sites des nouvelles courses (Senlis'oise, Loup Perdu, Boffi Fifty, Pierrefonds, Tour du Moudang), à vérifier avant ajout
 - [ ] Après chaque course : la passer côté « déjà courues » avec son temps (prochaine : D2B, 17 janvier 2027)
-- [ ] Statistiques de visite sans cookie (sans bandeau à faire accepter), possible maintenant que le domaine est choisi
 
 ## Plus tard
 
-- [ ] Page Formation, à partir de trois ou quatre certifications
+- [ ] Page Formation, à partir de trois ou quatre certifications (1 obtenue : Facilitation & design d'ateliers, déc. 2026 ; à venir : Microsoft AI Transformation Leader, PMI-CPMAI, Prosci)
 - [ ] Au lancement : construire le vrai site, ouvrir la page aux moteurs de recherche, créer un flux RSS et le signaler en pied de page
 
 ## Fait
@@ -36,6 +35,8 @@ Liste de Sébastien, à rappeler à sa demande. Mise à jour du 24 décembre 202
 - [x] Carte « Viser » : nouvelle accroche « De Clamart au Mont-Blanc… »
 - [x] Maquettes d'exploration du site rapatriées dans le dossier archives
 - [x] Polices hébergées sur le site, plus rien chez Google (mentions légales à jour)
+- [x] Carte « Apprendre » : certification Facilitation & design d'ateliers obtenue (24 décembre)
+- [x] Statistiques de visite : abandonnées (décision du 24 décembre)
 - [x] Hébergement : GitHub Pages, gardé avec le nom de domaine
 - [x] Nom de domaine sebastienbollengier.fr (OVH, zone DNS vers GitHub Pages) : vérifié, site en HTTPS avec le cadenas
 - [x] Photo de 2023 (sourire, veste camel) sur l'accueil, « Qui écrit ? » et l'aperçu de partage ; une version plus grande la rendrait plus nette
